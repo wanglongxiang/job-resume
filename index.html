@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>王龙翔 · 求职简历</title>
-  <meta name="description" content="求职简历：后端开发 / 游戏服务端开发方向">
+  <meta name="description" content="求职简历：架构师（技术架构／业务架构）方向">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,41 +15,46 @@
   <main class="page">
     <header class="head">
       <h1 class="name">王龙翔</h1>
-      <!-- 求职意向按投递方向二选一，确认后再替换下方占位 -->
-      <p class="target">求职意向：待补充</p>
+      <p class="target">求职意向：架构师（技术架构／业务架构）｜技术负责人</p>
       <ul class="meta">
         <li>期望城市：上海</li>
-        <li>工作年限：15 年以上后端开发经验</li>
+        <li>工作年限：15 年以上后端与架构经验</li>
         <li>手机：<a href="tel:13636346362">13636346362</a></li>
         <li>邮箱：<a href="mailto:271687219@qq.com">271687219@qq.com</a></li>
         <li>GitHub：<a href="https://github.com/wanglongxiang">wanglongxiang</a></li>
       </ul>
+      <p class="summary">长期负责服务端整体架构（技术架构与业务架构），同一岗位承担需求与方案评审、运营活动规则设计、版本交付管理，具备技术、产品、运营与项目管理的复合视角；带过团队，有香港、嘉兴跨地域协作经验。</p>
     </header>
 
     <section class="section">
       <h2>专业技能</h2>
       <dl class="skills">
         <div class="skill-row">
-          <dt>熟练</dt>
+          <dt>架构设计</dt>
           <dd>
-            PHP（Phalcon / Symfony / Laravel，社区、活动、赛事与运营后台业务）；
-            MySQL（表结构设计与索引、事务与并发控制，兼容 5.6）；
-            Redis（缓存、限流键设计、并发幂等与锁场景）
+            技术架构与业务架构设计、领域建模、服务拆分与边界划分；
+            网关接入与治理（路由契约、灰度回源、健康检查、优雅关闭）；
+            发布模型与稳定性治理
           </dd>
         </div>
         <div class="skill-row">
-          <dt>掌握</dt>
+          <dt>工程实现</dt>
           <dd>
-            Go（HTTP 服务、gin 服务开发、PHP 服务渐进迁移）；
-            Docker / docker-compose / Nginx + PHP-FPM（多环境交付与回滚）；
-            服务拆分与网关接入（路由契约、灰度回源、健康检查、优雅关闭）
+            PHP（Phalcon / Symfony / Laravel）、Go（HTTP / gin）、MySQL（表结构与索引、事务与并发控制）、
+            Redis（缓存、限流、并发幂等）、Docker / docker-compose、Nginx + PHP-FPM、K8s 基础实践
           </dd>
         </div>
         <div class="skill-row">
-          <dt>了解</dt>
+          <dt>产品与运营</dt>
           <dd>
-            Kubernetes（kubeadm 集群、Deployment / Service 层基础实践）；
-            Playwright（端到端用例与回归）；原生 JavaScript（ES modules、PWA 离线缓存）
+            需求梳理与方案设计、运营活动与赛事规则设计、指标口径与数据统计、
+            多端（H5 / 小程序 / APP / 后台）产品形态对齐
+          </dd>
+        </div>
+        <div class="skill-row">
+          <dt>项目管理</dt>
+          <dd>
+            版本节奏与交付验收、跨分部协作、提测与上线把关、缺陷优先级管理
           </dd>
         </div>
       </dl>
@@ -59,12 +64,13 @@
       <h2>工作经历</h2>
       <article class="entry">
         <div class="entry-head">
-          <h3>上海魔克信息科技有限公司（欢动游戏厅）<span class="sep">·</span>社区研发中心 研发专家（后端／服务端）</h3>
+          <h3>上海魔克信息科技有限公司（欢动游戏厅）<span class="sep">·</span>社区研发中心 研发专家（架构方向）</h3>
           <span class="period">2021.05 - 至今</span>
         </div>
         <ul class="bullets">
-          <li>负责社区业务线服务端，同时承担平台中心服务端的整体技术负责，覆盖架构设计、服务拆分、发布流程与交付，支撑社区、用户、商城、活动、赛事、任务与签到业务，对接 H5、小程序、Android、iOS 与运营后台。</li>
-          <li>现负责社区团队管理，带 1 名成员（香港分部），跨地域协作完成日常研发与交付；组织扁平化后以研发专家身份继续承担服务端整体技术负责。</li>
+          <li>负责平台中心服务端的整体技术架构与业务架构，含服务拆分、领域建模、发布流程与线上稳定性，支撑社区、用户、商城、活动、赛事、任务与签到业务，对接 H5、小程序、Android、iOS 与运营后台。</li>
+          <li>架构工作延伸承担产品、运营与 PM 事务：参与需求与产品方案评审，设计运营活动与赛事规则，牵头版本节奏与交付验收。</li>
+          <li>现负责社区团队管理，带 1 名成员（香港分部），跨地域协作完成日常研发与交付。</li>
           <li>与嘉兴分部 QA 团队协作推进版本研发与测试，负责提测节奏、缺陷优先级与上线把关。</li>
           <li>梳理并输出社区服务端总架构，界定 4 个在用服务（社区网关、任务中心、福利服务、原生社区接口）的职责边界与跨服务调用链路，明确社区积分与游戏币的币种路由与能力归属。</li>
           <li>制定项目发布规范，统一 PHP 7.1 版本与扩展、Nginx / PHP-FPM 配置、dev / test / alpha / 生产四环境入口与发布回滚流程，减少环境差异导致的回包与回滚。</li>

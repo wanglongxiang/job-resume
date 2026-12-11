@@ -107,6 +107,15 @@ a:hover {
 }
 
 /* 章节 */
+.summary {
+  margin: 10px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  line-height: 1.65;
+}
+
 .section {
   margin-bottom: 18px;
 }
@@ -142,7 +151,7 @@ a:hover {
 }
 
 .skill-row dt {
-  flex: 0 0 40px;
+  flex: 0 0 76px;
   color: var(--accent);
   font-weight: 600;
   font-size: 13.5px;
@@ -305,6 +314,13 @@ a:hover {
     font-size: 9pt;
   }
 
+  .summary {
+    margin-top: 6px;
+    padding-top: 5px;
+    font-size: 9pt;
+    line-height: 1.5;
+  }
+
   .section {
     margin-bottom: 10px;
   }
@@ -328,7 +344,7 @@ a:hover {
   }
 
   .skill-row dt {
-    flex-basis: 34px;
+    flex-basis: 66px;
     font-size: 9.5pt;
   }
 
