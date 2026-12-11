@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人简历 · 待补充</title>
+  <meta name="description" content="求职简历：后端开发 / 游戏服务端开发方向">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" id="print-btn">打印 / 导出 PDF</button>
+  </div>
+
+  <main class="page">
+    <header class="head">
+      <h1 class="name">待补充</h1>
+      <p class="target">求职意向：待补充</p>
+      <ul class="meta">
+        <li>期望城市：待补充</li>
+        <li>工作年限：待补充</li>
+        <li>手机：待补充</li>
+        <li>邮箱：待补充</li>
+        <li>GitHub：<a href="https://github.com/wanglongxiang">wanglongxiang</a></li>
+      </ul>
+    </header>
+
+    <section class="section">
+      <h2>专业技能</h2>
+      <dl class="skills">
+        <div class="skill-row">
+          <dt>熟练</dt>
+          <dd>
+            Go（HTTP 服务开发、MySQL 与 Redis 数据访问、健康检查探针、优雅关闭）；
+            MySQL / Redis（表结构设计、缓存与持久化数据分离，数据规模待补充）；
+            Docker / docker-compose（多服务编排、一键部署、数据卷与定时备份）
+          </dd>
+        </div>
+        <div class="skill-row">
+          <dt>掌握</dt>
+          <dd>
+            原生 JavaScript（ES modules 分层架构、PWA Service Worker 离线缓存、可安装 H5）；
+            PHP（后端业务接口开发，框架与项目范围待补充）；Git（分支管理与版本协作）
+          </dd>
+        </div>
+        <div class="skill-row">
+          <dt>了解</dt>
+          <dd>
+            Kubernetes 基础实践（Pod / Deployment / Service 层，具体场景待补充）；
+            Playwright（端到端用例与自动化回归）
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section">
+      <h2>工作经历</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>待补充（公司名称）<span class="sep">·</span>PHP 后端开发</h3>
+          <span class="period">任职时间待补充</span>
+        </div>
+        <ul class="bullets">
+          <li>参与公司内部系统后端开发，使用 PHP 实现业务接口与数据处理（系统名称、负责模块待补充）。</li>
+          <li>工作范围与交付结果待补充（如接口数量、响应时间、系统稳定性指标）。</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>项目经历</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>《山河九渡》2D 仙侠回合制 H5 游戏<span class="sep">·</span>独立开发</h3>
+          <span class="period">项目时间待补充</span>
+        </div>
+        <p class="sub"><span class="label">项目背景</span>面向浏览器与移动端浏览器的回合制游戏，可作为 PWA 安装到桌面或主屏，支持弱网与离线启动。</p>
+        <p class="sub"><span class="label">承担角色</span>独立负责前端、服务端、数值与战斗规则设计、部署与线上运维。</p>
+        <ul class="bullets">
+          <li>前端采用原生 ES modules 分层架构，按视图、逻辑、数据、通信拆分模块，不依赖构建工具即可运行与调试。</li>
+          <li>使用 Service Worker 实现 PWA 离线缓存，静态资源与离线入口可缓存，降低弱网下的加载失败率。</li>
+          <li>服务端基于 Go 实现游戏服务，MySQL 存储玩家与养成数据，Redis 承担缓存与会话类数据（具体使用场景待补充）。</li>
+          <li>使用 docker-compose 一键拉起前端、服务端、MySQL、Redis，配置容器健康探针与优雅关闭，避免重启时连接被强断。</li>
+          <li>编写数据备份脚本并纳入部署流程，保证线上数据可回滚（备份周期与恢复演练次数待补充）。</li>
+          <li>用 Playwright 覆盖核心流程的端到端用例，回归主要玩法与登录链路（用例数量待补充）。</li>
+        </ul>
+        <p class="sub"><span class="label">项目结果</span>已完成可玩版本并部署上线，形成数值与战斗规则的文档化交付（在线人数、留存、性能数据待补充）。</p>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>教育背景</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>待补充（学校）<span class="sep">·</span>待补充（专业）<span class="sep">·</span>待补充（学历）</h3>
+          <span class="period">就读时间待补充</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <h2>其他</h2>
+      <ul class="bullets">
+        <li>文档化交付：具备数值设计与战斗规则文档的编写经验，规则可直接转成研发实现与验收标准（文档类型与使用方待补充）。</li>
+        <li>开源与代码：GitHub <a href="https://github.com/wanglongxiang">wanglongxiang</a>，《山河九渡》仓库地址待补充。</li>
+        <li>证书：待补充。技术博客 / 技术输出：待补充。</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
